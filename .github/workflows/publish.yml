@@ -1,0 +1,30 @@
+# Checks every pull request. After a merge into main it also puts the packed file online, where the game reads it.
+name: Publish
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: publish-${{ github.ref }}
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pack.py site/intro.json
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push'
+        with:
+          path: site
+  publish:
+    if: github.event_name == 'push'
+    needs: pack
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

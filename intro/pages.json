@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "tagline": "Some legends only appear when wet.",
+  "pages": [
+    {
+      "words": "Urbino. Too hot to think.",
+      "edge": "fff3d6",
+      "layers": [
+        {"picture": "intro1.png"}
+      ]
+    },
+    {
+      "who": "Nonna",
+      "words": "“Tony, don’t put that th...”",
+      "edge": "f3a698",
+      "layers": [
+        {"picture": "intro2_back.png"},
+        {"tony": {"x": 226, "y": 466, "scale": 0.98, "armL": -12, "armR": 62}},
+        {"picture": "intro2_front.png"}
+      ]
+    },
+    {
+      "who": "An old man",
+      "words": "“GAVETTONE!”",
+      "edge": "f3c75c",
+      "sound": "splash",
+      "layers": [
+        {"picture": "intro3.png"}
+      ]
+    },
+    {
+      "who": "A ghost",
+      "words": "“Finally. Five hundred years without a drink.”",
+      "edge": "f3a698",
+      "layers": [
+        {"picture": "intro4.png"}
+      ]
+    },
+    {
+      "who": "The ghost",
+      "words": "“Ga-wet-Tony? A strange name. I like it. Mine is... oh dear. It has gone.”",
+      "edge": "dfe9c8",
+      "layers": [
+        {"picture": "intro5_back.png"},
+        {"tony": {"x": 100, "y": 520, "scale": 0.98, "armL": -18, "armR": -16}},
+        {"picture": "intro5_front.png"}
+      ]
+    },
+    {
+      "who": "The ghost",
+      "words": "“There are more of us, all over Italy. Hurry. We are drying out.”",
+      "edge": "fff3d6",
+      "sound": "whistle",
+      "layers": [
+        {"picture": "intro6.png"}
+      ]
+    },
+    {
+      "who": "Nonna",
+      "words": "“I never finished it. Aim for the ones who don’t look up.”",
+      "edge": "f3c75c",
+      "sound": "meow",
+      "layers": [
+        {"picture": "intro7_back.png"},
+        {"tony": {"x": 98, "y": 528, "scale": 1.06, "armL": 0, "armR": 26}},
+        {"picture": "intro7_front.png"}
+      ]
+    }
+  ]
+}
