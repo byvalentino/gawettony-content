@@ -57,6 +57,34 @@
     },
     {
       "who": "Nonna",
+      "words": "“Take my suitcase. Money, water bombs, tickets, gifts and clean clothes.”",
+      "edge": "dfe9c8",
+      "layers": [
+        {"picture": "intro_suitcase_back.png"},
+        {"tony": {"x": 78, "y": 534, "scale": 0.98, "armL": 6, "armR": 30}},
+        {"picture": "intro_suitcase_front.png"}
+      ]
+    },
+    {
+      "who": "Nonna",
+      "words": "“In the pocket: the map, your itinerary and my album. Don’t lose them.”",
+      "edge": "f3a698",
+      "layers": [
+        {"picture": "intro_pocket.png"}
+      ]
+    },
+    {
+      "who": "Nonna",
+      "words": "“The Asciutto police never forget an outfit. So change yours, often.”",
+      "edge": "fff3d6",
+      "layers": [
+        {"picture": "intro_clothes_back.png"},
+        {"tony": {"x": 88, "y": 536, "scale": 0.98, "armL": 0, "armR": 26}},
+        {"picture": "intro_clothes_front.png"}
+      ]
+    },
+    {
+      "who": "Nonna",
       "words": "“I never finished it. Aim for the ones who don’t look up.”",
       "edge": "f3c75c",
       "sound": "meow",
