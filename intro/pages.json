@@ -6,7 +6,9 @@
       "words": "Urbino. Too hot to think.",
       "edge": "fff3d6",
       "layers": [
-        {"picture": "intro1.png"}
+        {
+          "picture": "intro1.png"
+        }
       ]
     },
     {
@@ -14,9 +16,21 @@
       "words": "“Tony, don’t put that th...”",
       "edge": "f3a698",
       "layers": [
-        {"picture": "intro2_back.png"},
-        {"tony": {"x": 226, "y": 466, "scale": 0.98, "armL": -12, "armR": 62}},
-        {"picture": "intro2_front.png"}
+        {
+          "picture": "intro2_back.png"
+        },
+        {
+          "tony": {
+            "x": 226,
+            "y": 466,
+            "scale": 0.98,
+            "armL": -12,
+            "armR": 62
+          }
+        },
+        {
+          "picture": "intro2_front.png"
+        }
       ]
     },
     {
@@ -25,15 +39,19 @@
       "edge": "f3c75c",
       "sound": "splash",
       "layers": [
-        {"picture": "intro3.png"}
+        {
+          "picture": "intro3.png"
+        }
       ]
     },
     {
       "who": "A ghost",
-      "words": "“Finally. Five hundred years without a drink.”",
+      "words": "“Finally! My first drink in five hundred years. And my first laugh.”",
       "edge": "f3a698",
       "layers": [
-        {"picture": "intro4.png"}
+        {
+          "picture": "intro4.png"
+        }
       ]
     },
     {
@@ -41,18 +59,101 @@
       "words": "“Ga-wet-Tony? A strange name. I like it. Mine is... oh dear. It has gone.”",
       "edge": "dfe9c8",
       "layers": [
-        {"picture": "intro5_back.png"},
-        {"tony": {"x": 100, "y": 520, "scale": 0.98, "armL": -18, "armR": -16}},
-        {"picture": "intro5_front.png"}
+        {
+          "picture": "intro5_back.png"
+        },
+        {
+          "tony": {
+            "x": 100,
+            "y": 520,
+            "scale": 0.98,
+            "armL": -18,
+            "armR": -16
+          }
+        },
+        {
+          "picture": "intro5_front.png"
+        }
+      ]
+    },
+    {
+      "who": "The ghosts",
+      "words": "“Bravo! We pay for a good show. Soak anyone you like!”",
+      "edge": "fff3d6",
+      "sound": "coin",
+      "layers": [
+        {
+          "picture": "intro_tips_back.png"
+        },
+        {
+          "tony": {
+            "x": 312,
+            "y": 436,
+            "scale": 0.9,
+            "armL": -40,
+            "armR": 112
+          }
+        },
+        {
+          "picture": "intro_tips_front.png"
+        }
+      ]
+    },
+    {
+      "who": "The old man",
+      "words": "“Who threw that? I see no ghosts. I see YOU! Now it’s my turn.”",
+      "edge": "dfe9c8",
+      "sound": "throw",
+      "layers": [
+        {
+          "picture": "intro_revenge_back.png"
+        },
+        {
+          "tony": {
+            "x": 318,
+            "y": 506,
+            "scale": 1,
+            "armL": 75,
+            "armR": -75
+          }
+        },
+        {
+          "picture": "intro_revenge_front.png"
+        }
+      ]
+    },
+    {
+      "who": "A ghost at home",
+      "words": "“Lire, please! Solve my riddle, and you get bombs and tickets.”",
+      "edge": "f3a698",
+      "sound": "coin",
+      "layers": [
+        {
+          "picture": "intro_riddle_back.png"
+        },
+        {
+          "tony": {
+            "x": 82,
+            "y": 528,
+            "scale": 1,
+            "armL": 0,
+            "armR": 80
+          }
+        },
+        {
+          "picture": "intro_riddle_front.png"
+        }
       ]
     },
     {
       "who": "The ghost",
-      "words": "“There are more of us, all over Italy. Hurry. We are drying out.”",
+      "words": "“Police! They can’t see ghosts. So borrow a sheet and walk right past.”",
       "edge": "fff3d6",
       "sound": "whistle",
       "layers": [
-        {"picture": "intro6.png"}
+        {
+          "picture": "intro6.png"
+        }
       ]
     },
     {
@@ -60,9 +161,21 @@
       "words": "“Take my suitcase. Money, water bombs, tickets, gifts and clean clothes.”",
       "edge": "dfe9c8",
       "layers": [
-        {"picture": "intro_suitcase_back.png"},
-        {"tony": {"x": 78, "y": 534, "scale": 0.98, "armL": 6, "armR": 30}},
-        {"picture": "intro_suitcase_front.png"}
+        {
+          "picture": "intro_suitcase_back.png"
+        },
+        {
+          "tony": {
+            "x": 78,
+            "y": 534,
+            "scale": 0.98,
+            "armL": 6,
+            "armR": 30
+          }
+        },
+        {
+          "picture": "intro_suitcase_front.png"
+        }
       ]
     },
     {
@@ -70,7 +183,9 @@
       "words": "“In the pocket: the map, your itinerary and my album. Don’t lose them.”",
       "edge": "f3a698",
       "layers": [
-        {"picture": "intro_pocket.png"}
+        {
+          "picture": "intro_pocket.png"
+        }
       ]
     },
     {
@@ -78,20 +193,44 @@
       "words": "“The Asciutto police never forget an outfit. So change yours, often.”",
       "edge": "fff3d6",
       "layers": [
-        {"picture": "intro_clothes_back.png"},
-        {"tony": {"x": 88, "y": 536, "scale": 0.98, "armL": 0, "armR": 26}},
-        {"picture": "intro_clothes_front.png"}
+        {
+          "picture": "intro_clothes_back.png"
+        },
+        {
+          "tony": {
+            "x": 88,
+            "y": 536,
+            "scale": 0.98,
+            "armL": 0,
+            "armR": 26
+          }
+        },
+        {
+          "picture": "intro_clothes_front.png"
+        }
       ]
     },
     {
       "who": "Nonna",
-      "words": "“I never finished it. Aim for the ones who don’t look up.”",
+      "words": "“Every city has ghosts in need of a laugh. Fill my album. And look up, for once.”",
       "edge": "f3c75c",
       "sound": "meow",
       "layers": [
-        {"picture": "intro7_back.png"},
-        {"tony": {"x": 98, "y": 528, "scale": 1.06, "armL": 0, "armR": 26}},
-        {"picture": "intro7_front.png"}
+        {
+          "picture": "intro7_back.png"
+        },
+        {
+          "tony": {
+            "x": 98,
+            "y": 528,
+            "scale": 1.06,
+            "armL": 0,
+            "armR": 26
+          }
+        },
+        {
+          "picture": "intro7_front.png"
+        }
       ]
     }
   ]
